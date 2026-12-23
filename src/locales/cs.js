@@ -17,8 +17,7 @@ export const cs = {
     intro: {
         firstName: "Ella",
         lastName: "Šenov&shy;ská",
-        subtitleKeywords: ["Fokus", "Preciznost", "Smysl pro detail"],
-        imgAlt: "Ella Šenovská"
+        subtitleKeywords: ["Fokus", "Preciznost", "Smysl pro detail"]
     },
     about: {
         title: "Kdo jsem",

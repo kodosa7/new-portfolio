@@ -77,11 +77,6 @@ export default function Header() {
                     ))}
                 </p>
 
-                <img
-                    src="/img/photo.webp"
-                    alt={t.intro.imgAlt || "Ella Šenovská"}
-                    className="intro__img"
-                />
             </div>
         </header>
     );
