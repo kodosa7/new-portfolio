@@ -6,8 +6,8 @@ This is the web portfolio summarizing my knowledge
 with the goal of finding a job.
 
 ## Technologies used
--   ReactJS
--   SCSS
+- ReactJS
+- SCSS
 
 ## Test locally without internet
 
